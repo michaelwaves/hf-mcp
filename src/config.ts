@@ -6,6 +6,7 @@ import { HuggingFaceConfig } from './types.js';
  */
 export function loadConfig(): HuggingFaceConfig {
     return {
-        baseUrl: process.env.HF_BASE_URL || 'https://huggingface.co'
+        baseUrl: process.env.HF_BASE_URL || 'https://huggingface.co',
+        token: process.env.HF_TOKEN || process.env.HUGGINGFACE_HUB_TOKEN
     };
 }

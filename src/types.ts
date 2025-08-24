@@ -3,6 +3,7 @@
  */
 export interface HuggingFaceConfig {
     baseUrl: string;
+    token?: string;
 }
 
 /**

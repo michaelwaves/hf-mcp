@@ -10,12 +10,18 @@ export class HuggingFaceClient {
 
     constructor(config: HuggingFaceConfig) {
         this.config = config;
+        const headers: Record<string, string> = {
+            'User-Agent': 'hf-mcp/0.1.0'
+        };
+        
+        if (config.token) {
+            headers['Authorization'] = `Bearer ${config.token}`;
+        }
+        
         this.httpClient = axios.create({
             baseURL: config.baseUrl,
             timeout: 30000,
-            headers: {
-                'User-Agent': 'hf-mcp/0.1.0'
-            }
+            headers
         });
     }
 
