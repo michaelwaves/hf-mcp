@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides access to the Hugging Face Hub API, allowing you to search and retrieve information about models, datasets, and their metadata.
 
+<a href="https://glama.ai/mcp/servers/@michaelwaves/hf-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@michaelwaves/hf-mcp/badge" alt="Hugging Face Hub Server MCP server" />
+</a>
+
 ## Features
 
 - **Models API**: Search models, get detailed model info, and retrieve model tags
